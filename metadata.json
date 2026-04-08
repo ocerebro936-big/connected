@@ -1,0 +1,9 @@
+{
+  "name": "Bluewhite AI (Blue)",
+  "description": "O Companheiro Inteligente Universal - Um cérebro digital que mistura assistente pessoal, automação de casa e IA de conhecimento.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "geolocation"
+  ]
+}
